@@ -3,76 +3,103 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Narasimma Varman — Website, Poster, Video, App Services | Pudukkottai</title>
-<meta name="description" content="Narasimma Varman, Pudukkottai. Website design, poster design, video editing, app building, digital marketing help. WhatsApp order pannunga.">
+<title>Narasimma Varman — Premium Website, Poster, Video, App Services | Pudukkottai</title>
+<meta name="description" content="Narasimma Varman, Pudukkottai. Premium website design, poster design, video editing, app building, digital marketing help. WhatsApp order pannunga.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;800&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
-body{background:#0a0a0a;color:#f5efe0;font-family:system-ui,-apple-system,'Segoe UI',sans-serif;line-height:1.6}
-a{color:#c6a15b}
-.hero{padding:56px 20px 40px;text-align:center;background:radial-gradient(ellipse at top,#1c1608,#0a0a0a 70%)}
-.badge{display:inline-block;border:1px solid #c6a15b;color:#c6a15b;border-radius:999px;padding:4px 14px;font-size:13px;letter-spacing:1px}
-h1{font-size:clamp(30px,7vw,52px);margin:16px 0 8px;color:#fff}
-h1 span{color:#c6a15b}
-.sub{color:#cfc7ae;max-width:560px;margin:0 auto 24px}
-.btn{display:inline-block;background:#c6a15b;color:#0a0a0a;font-weight:700;padding:14px 28px;border-radius:12px;text-decoration:none;margin:6px}
-.btn.alt{background:transparent;color:#c6a15b;border:1px solid #c6a15b}
-section{padding:36px 20px;max-width:1000px;margin:0 auto}
-h2{color:#fff;font-size:26px;margin-bottom:18px;text-align:center}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
-.card{background:#141414;border:1px solid #2a2415;border-radius:16px;padding:22px}
-.card h3{color:#c6a15b;margin-bottom:8px;font-size:19px}
-.card p{color:#cfc7ae;font-size:15px;margin-bottom:14px}
-.order{display:inline-block;background:#25d366;color:#062b16;font-weight:700;padding:10px 18px;border-radius:10px;text-decoration:none}
-.price{color:#9a917a;font-size:13px;margin-top:10px}
-.prize{background:#141414;border:1px solid #c6a15b;border-radius:16px;padding:24px;text-align:center}
-.prize b{color:#c6a15b}
-.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;text-align:center}
-.step{background:#141414;border-radius:16px;padding:20px}
-.step .n{font-size:28px;color:#c6a15b;font-weight:800}
-footer{text-align:center;padding:32px 20px;color:#9a917a;font-size:14px;border-top:1px solid #222}
-footer a{margin:0 8px}
+html{scroll-behavior:smooth}
+body{background:#050505;color:#f5efe0;font-family:Inter,system-ui,sans-serif;line-height:1.6;overflow-x:hidden}
+a{color:#e8c87a}
+.hero{min-height:92vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:70px 20px;position:relative;background:radial-gradient(ellipse 80% 50% at 50% -10%,rgba(198,161,91,.35),transparent),radial-gradient(ellipse 60% 40% at 80% 110%,rgba(198,161,91,.18),transparent),#050505}
+.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 40%,rgba(232,200,122,.08) 50%,transparent 60%);animation:shine 6s ease-in-out infinite}
+@keyframes shine{0%,100%{transform:translateX(-60%)}50%{transform:translateX(60%)}}
+@keyframes rise{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+.rise{animation:rise .9s ease both}.d1{animation-delay:.15s}.d2{animation-delay:.3s}.d3{animation-delay:.45s}
+.badge{border:1px solid rgba(232,200,122,.6);color:#e8c87a;border-radius:999px;padding:6px 18px;font-size:12px;letter-spacing:3px;background:rgba(198,161,91,.08)}
+h1{font-family:'Playfair Display',serif;font-size:clamp(40px,9vw,76px);line-height:1.05;margin:22px 0 10px;color:#fff}
+h1 span{background:linear-gradient(120deg,#a87f3d,#f0d48a,#c6a15b);-webkit-background-clip:text;background-clip:text;color:transparent}
+.tag{letter-spacing:4px;font-size:13px;color:#cbbd97;text-transform:uppercase}
+.sub{color:#d8cfb4;max-width:600px;margin:20px auto 30px;font-size:17px}
+.btn{display:inline-block;background:linear-gradient(120deg,#a87f3d,#e8c87a);color:#141005;font-weight:800;padding:16px 32px;border-radius:999px;text-decoration:none;margin:6px;box-shadow:0 10px 30px rgba(198,161,91,.35);transition:.25s}
+.btn:hover{transform:translateY(-2px)}
+.btn.alt{background:transparent;color:#e8c87a;border:1px solid rgba(232,200,122,.6);box-shadow:none}
+.prize-badge{margin-top:34px;border:1px solid rgba(232,200,122,.5);background:rgba(20,16,5,.7);border-radius:16px;padding:16px 22px;max-width:640px}
+.prize-badge b{color:#e8c87a}
+section{padding:56px 20px;max-width:1080px;margin:0 auto}
+h2{font-family:'Playfair Display',serif;color:#fff;font-size:clamp(28px,5vw,40px);text-align:center;margin-bottom:8px}
+h2 span{color:#e8c87a}
+.lead{text-align:center;color:#b8ad8f;margin-bottom:32px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.card{background:linear-gradient(160deg,#161310,#0b0b0b);border:1px solid rgba(198,161,91,.25);border-radius:22px;padding:28px;transition:.3s;opacity:0;transform:translateY(24px)}
+.card.show{opacity:1;transform:none}
+.card:hover{border-color:rgba(232,200,122,.8);transform:translateY(-5px);box-shadow:0 18px 40px rgba(0,0,0,.6)}
+.icon{font-size:38px;width:68px;height:68px;display:flex;align-items:center;justify-content:center;border-radius:18px;background:rgba(198,161,91,.12);border:1px solid rgba(198,161,91,.35);margin-bottom:16px}
+.card h3{color:#fff;font-size:20px;margin-bottom:8px}
+.card p{color:#cfc7ae;font-size:15px;margin-bottom:18px}
+.order{display:inline-block;background:#25d366;color:#052b16;font-weight:800;padding:12px 22px;border-radius:999px;text-decoration:none}
+.price{color:#9a917a;font-size:13px;margin-top:12px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:20px;text-align:center}
+.step{background:linear-gradient(160deg,#161310,#0b0b0b);border:1px solid rgba(198,161,91,.25);border-radius:22px;padding:28px 20px}
+.step .n{font-family:'Playfair Display',serif;font-size:44px;color:#e8c87a;font-weight:800}
+.cta{text-align:center;background:radial-gradient(ellipse at center,rgba(198,161,91,.22),transparent 70%);border:1px solid rgba(198,161,91,.4);border-radius:28px;padding:48px 24px}
+footer{text-align:center;padding:36px 20px 110px;color:#9a917a;font-size:14px;border-top:1px solid #1d1a12}
+footer a{margin:0 10px;text-decoration:none}
+.sticky{position:fixed;right:18px;bottom:18px;z-index:50;background:#25d366;color:#052b16;font-weight:800;padding:15px 24px;border-radius:999px;text-decoration:none;box-shadow:0 12px 32px rgba(37,211,102,.45);animation:pulse 2.2s infinite}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.05)}}
 </style>
 </head>
 <body>
 <header class="hero">
-  <span class="badge">PUDUKKOTTAI • TAMIL NADU</span>
-  <h1>Narasimma <span>Varman</span></h1>
-  <p class="sub">Ungal business-ku website, poster, video, app — ellame ready panni tharuven. Simple price, nalla work, Tamil-la pesalam.</p>
-  <a class="btn" href="https://wa.me/916382391738?text=Vanakkam%20Varma%2C%20enakku%20oru%20work%20venum">WhatsApp-la Order Pannunga</a>
-  <a class="btn alt" href="#services">Services Paarunga</a>
+  <span class="badge rise">PUDUKKOTTAI • TAMIL NADU</span>
+  <h1 class="rise d1">Narasimma <span>Varman</span></h1>
+  <p class="tag rise d2">Premium Digital Services</p>
+  <p class="sub rise d2">Ungal business-ku website, poster, video, app — ellame premium-a ready panni tharuven. Tamil-la pesalam, nalla work, simple price.</p>
+  <div class="rise d3">
+    <a class="btn" href="https://wa.me/916382391738?text=Vanakkam%20Varma%2C%20enakku%20oru%20work%20venum">WhatsApp-la Order Pannunga</a>
+    <a class="btn alt" href="#services">Services Paarunga</a>
+  </div>
+  <div class="prize-badge rise d3">🏆 <b>2nd Prize</b> — Naan Mudhalvan AI Driven Digital Marketing Hackathon, Bharathidasan University (30.10.2026)</div>
 </header>
 
 <section id="services">
-  <h2>Enna Work Pannuven?</h2>
+  <h2>Enna Work <span>Pannuven?</span></h2>
+  <p class="lead">Ovvondrum unga business valara ready panna premium work.</p>
   <div class="grid">
-    <div class="card"><h3>🌐 Website Design</h3><p>Shop, business, portfolio-ku azhagana website. Mobile-layum nalla theriyum.</p>
+    <div class="card"><div class="icon">🌐</div><h3>Website Design</h3><p>Shop, business, portfolio-ku azhagana premium website. Mobile-layum super-a theriyum.</p>
       <a class="order" href="https://wa.me/916382391738?text=Vanakkam%20Varma%2C%20enakku%20website%20design%20venum">Order Pannunga</a>
       <p class="price">Price: work paathu solluvom</p></div>
-    <div class="card"><h3>🎨 Poster Design</h3><p>Shop offer, festival, social media poster — customer paakura maari design.</p>
+    <div class="card"><div class="icon">🎨</div><h3>Poster Design</h3><p>Shop offer, festival, social media poster — customer paathu nikkura maari design.</p>
       <a class="order" href="https://wa.me/916382391738?text=Vanakkam%20Varma%2C%20enakku%20poster%20design%20venum">Order Pannunga</a>
       <p class="price">Price: work paathu solluvom</p></div>
-    <div class="card"><h3>🎬 Video Editing / Generation</h3><p>Reels, ads, promo video edit panni tharuven. AI video-um ready pannuven.</p>
+    <div class="card"><div class="icon">🎬</div><h3>Video Editing / Generation</h3><p>Reels, ads, promo video premium-a edit panni tharuven. AI video-um ready pannuven.</p>
       <a class="order" href="https://wa.me/916382391738?text=Vanakkam%20Varma%2C%20enakku%20video%20editing%20venum">Order Pannunga</a>
       <p class="price">Price: work paathu solluvom</p></div>
-    <div class="card"><h3>📱 App Building</h3><p>Ungal idea-ku simple Android app ready panni tharuven.</p>
+    <div class="card"><div class="icon">📱</div><h3>App Building</h3><p>Ungal idea-ku simple, azhagana Android app ready panni tharuven.</p>
       <a class="order" href="https://wa.me/916382391738?text=Vanakkam%20Varma%2C%20enakku%20app%20ready%20pannanum">Order Pannunga</a>
       <p class="price">Price: work paathu solluvom</p></div>
-    <div class="card"><h3>📈 Digital Marketing Help</h3><p>Instagram, social media-la unga business-a valakka help pannuven.</p>
+    <div class="card"><div class="icon">📈</div><h3>Digital Marketing Help</h3><p>Instagram, social media-la unga business-a valakka help pannuven.</p>
       <a class="order" href="https://wa.me/916382391738?text=Vanakkam%20Varma%2C%20enakku%20digital%20marketing%20help%20venum">Order Pannunga</a>
       <p class="price">Price: work paathu solluvom</p></div>
   </div>
 </section>
 
 <section>
-  <div class="prize">🏆 <b>2nd Prize</b> — Naan Mudhalvan AI Driven Digital Marketing Hackathon, Bharathidasan University (30.10.2026)</div>
-</section>
-
-<section>
-  <h2>Order Panna Eppadi?</h2>
+  <h2>Order Panna <span>Eppadi?</span></h2>
+  <p class="lead">Moonu simple step dhaan.</p>
   <div class="steps">
     <div class="step"><div class="n">1</div><p>WhatsApp-la message pannunga</p></div>
     <div class="step"><div class="n">2</div><p>Enna work venum nu sollunga, price solluven</p></div>
     <div class="step"><div class="n">3</div><p>Work ready aana apram delivery</p></div>
+  </div>
+</section>
+
+<section>
+  <div class="cta">
+    <h2>Unga Business <span>Ready-a?</span></h2>
+    <p class="lead">Ippove WhatsApp pannunga, work start pannalam.</p>
+    <a class="btn" href="https://wa.me/916382391738?text=Vanakkam%20Varma%2C%20enakku%20oru%20work%20venum">Ippove Order Pannunga</a>
   </div>
 </section>
 
@@ -85,5 +112,10 @@ footer a{margin:0 8px}
     <a href="https://www.linkedin.com/in/narasimma-varman-3b9377374">LinkedIn</a>
   </p>
 </footer>
+<a class="sticky" href="https://wa.me/916382391738?text=Vanakkam%20Varma%2C%20enakku%20oru%20work%20venum">💬 WhatsApp Order</a>
+<script>
+const io=new IntersectionObserver(es=>es.forEach((e,i)=>{if(e.isIntersecting){setTimeout(()=>e.target.classList.add('show'),i*90);io.unobserve(e.target)}}),{threshold:.15});
+document.querySelectorAll('.card').forEach(c=>io.observe(c));
+</script>
 </body>
 </html>
