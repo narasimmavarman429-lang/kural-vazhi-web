@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://narasimmavarman429-lang.github.io/kural-vazhi-web/digiverse/sitemap.xml
