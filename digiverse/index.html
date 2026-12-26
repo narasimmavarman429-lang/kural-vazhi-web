@@ -1,0 +1,97 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DIGIVERSE AI Content Calendar Studio — Explore Beyond Digital</title>
+<meta name="description" content="Plan smarter. Create faster. Grow bigger. DIGIVERSE content calendar, caption, hashtag, reel script and poster prompt studio.">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,Arial,sans-serif;background:#020617;color:#f8fafc}
+a{color:#facc15}.wrap{max-width:1180px;margin:auto;padding:20px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:16px 20px;position:sticky;top:0;background:rgba(2,6,23,.9);backdrop-filter:blur(12px);z-index:5;border-bottom:1px solid #1e3a5f}
+.logo{font-weight:900;letter-spacing:3px;font-size:22px}.logo b{color:#facc15}.logo small{display:block;font-size:9px;letter-spacing:4px;color:#38bdf8}
+.hero{text-align:center;padding:70px 20px;background:radial-gradient(circle at 50% 0,#123a6d,#020617 65%)}
+.hero h1{font-size:clamp(38px,7vw,72px);margin:10px;line-height:1.05}.gold{color:#facc15}.cyan{color:#22d3ee}
+.btn{display:inline-block;background:linear-gradient(135deg,#facc15,#b45309);color:#111;padding:14px 24px;border-radius:30px;font-weight:800;border:0;cursor:pointer;margin:6px}
+.btn2{background:transparent;color:#fff;border:1px solid #38bdf8}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.card{background:rgba(15,23,42,.8);border:1px solid #1e40af;border-radius:18px;padding:20px;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+input,select,textarea{width:100%;padding:12px;margin:6px 0 14px;border-radius:10px;border:1px solid #334155;background:#0f172a;color:#fff}
+label{font-size:13px;color:#cbd5e1}.dash{display:grid;grid-template-columns:210px 1fr;gap:16px}
+.side button{display:block;width:100%;text-align:left;background:transparent;color:#e2e8f0;border:0;padding:12px;border-radius:10px;cursor:pointer}
+.side button.on{background:linear-gradient(135deg,#1d4ed8,#0ea5e9);font-weight:800}
+.tab{display:none}.tab.on{display:block}.item{border-left:4px solid #facc15}
+.badge{background:#164e63;color:#a5f3fc;padding:3px 9px;border-radius:20px;font-size:12px}
+.note{background:#422006;border:1px solid #f59e0b;padding:14px;border-radius:12px}
+@media(max-width:760px){.dash{grid-template-columns:1fr}.side{display:flex;overflow:auto}.side button{white-space:nowrap}}
+@media print{nav,.hero,.noprint{display:none}body{background:#fff;color:#000}.card{border:1px solid #999;background:#fff}}
+</style></head><body>
+<nav><div class="logo">DIGI<b>V</b>ERSE<small>EXPLORE BEYOND DIGITAL</small></div><div><a href="#features">Features</a> &nbsp;<a href="#studio">Studio</a> &nbsp;<a href="#pricing">Pricing</a></div></nav>
+<section class="hero"><div class="badge">AI CONTENT CALENDAR STUDIO • MVP</div>
+<h1>PLAN SMARTER.<br><span class="gold">CREATE FASTER.</span><br><span class="cyan">GROW BIGGER.</span></h1>
+<p>Your social media content planning assistant. Generate, organize, and manage your entire content strategy in one place.</p>
+<a class="btn" href="#studio">Start Creating Free</a><a class="btn btn2" href="#features">Explore Features</a>
+<p style="color:#94a3b8">Smart template generator works now in your browser. Live AI API generation is setup-pending (API key needed) — never faked.</p></section>
+
+<div class="wrap" id="features"><h2>Features</h2><div class="grid">
+<div class="card">📅<h3>Content Calendar</h3><p>7 / 15 / 30 day date-wise plan with topic, caption, hashtags, CTA and posting time.</p></div>
+<div class="card">✍️<h3>Caption Generator</h3><p>Tamil / English captions in different tones.</p></div>
+<div class="card">#️⃣<h3>Hashtag Generator</h3><p>Relevant hashtag sets for your business.</p></div>
+<div class="card">🎬<h3>Reel Script</h3><p>Hook, scenes, voiceover and CTA for 15–30s reels.</p></div>
+<div class="card">🎨<h3>Poster Prompt</h3><p>Ready prompt for AI image / poster tools.</p></div>
+<div class="card">🎯<h3>Brand Kit</h3><p>Save brand name, colours, voice and audience on this device.</p></div>
+</div><h2>How It Works</h2><div class="grid">
+<div class="card"><h3>1. Brand details podunga</h3><p>Business, audience, objective select pannunga.</p></div>
+<div class="card"><h3>2. Generate pannunga</h3><p>Date-wise content plan ready aagum.</p></div>
+<div class="card"><h3>3. Export / Post</h3><p>CSV download or print PDF. Posting neenga manual-a pannunga.</p></div></div></div>
+
+<div class="wrap" id="studio"><h2>DIGIVERSE Studio</h2>
+<div class="note">Honest status: Generator, calendar, caption, hashtag, reel, poster prompt, brand kit, CSV/print work now (saved in this browser). Login, social auto-publishing and live analytics are <b>setup-pending</b> — platform API approval / keys needed.</div><br>
+<div class="dash"><aside class="card side" id="side"></aside><main>
+<section class="tab card" id="tab-generator"><h3>📅 Calendar Generator</h3>
+<label>Brand / Business Name</label><input id="brand" placeholder="e.g. DIGIVERSE">
+<label>Business Category</label><input id="cat" placeholder="e.g. Digital Marketing Studio">
+<label>Target Audience</label><input id="aud" placeholder="e.g. Small business owners">
+<label>Objective</label><select id="obj"><option>Brand Awareness</option><option>Lead Generation</option><option>Sales Growth</option><option>Audience Engagement</option><option>Product Promotion</option></select>
+<label>Platform</label><select id="plat"><option>Instagram</option><option>Facebook</option><option>YouTube</option><option>LinkedIn</option><option>WhatsApp Status</option></select>
+<label>Language</label><select id="lang"><option>English</option><option>Tamil</option><option>Tanglish</option></select>
+<label>Duration</label><select id="days"><option>7</option><option>15</option><option selected>30</option></select>
+<label>Start Date</label><input type="date" id="start">
+<button class="btn" onclick="generate()">GENERATE CALENDAR</button></section>
+
+<section class="tab card" id="tab-calendar"><h3>🗓️ My Content Calendar</h3>
+<button class="btn noprint" onclick="exportCSV()">Export CSV</button><button class="btn btn2 noprint" onclick="window.print()">Print / PDF</button>
+<div id="cal"></div></section>
+
+<section class="tab card" id="tab-caption"><h3>✍️ Caption Generator</h3><label>Topic</label><input id="capTopic" placeholder="New poster design offer"><label>Tone</label><select id="capTone"><option>Professional</option><option>Friendly</option><option>Sales</option><option>Tamil</option></select><button class="btn" onclick="genCaption()">Generate</button><p id="capOut"></p></section>
+<section class="tab card" id="tab-hashtag"><h3>#️⃣ Hashtag Generator</h3><label>Business / Topic</label><input id="hashTopic" placeholder="digital marketing"><button class="btn" onclick="genHash()">Generate</button><p id="hashOut"></p></section>
+<section class="tab card" id="tab-reel"><h3>🎬 Reel Script Generator</h3><label>Service / Topic</label><input id="reelTopic" placeholder="Website design"><button class="btn" onclick="genReel()">Generate</button><div id="reelOut"></div></section>
+<section class="tab card" id="tab-poster"><h3>🎨 Poster Prompt Generator</h3><label>Poster Topic</label><input id="posterTopic" placeholder="Powerful website for your business"><button class="btn" onclick="genPoster()">Generate</button><p id="posterOut"></p></section>
+<section class="tab card" id="tab-brand"><h3>🎯 Brand Kit</h3><label>Brand Name</label><input id="bkName"><label>Brand Colours</label><input id="bkColor" placeholder="Navy, Gold, Cyan"><label>Brand Voice</label><input id="bkVoice" placeholder="Premium, friendly Tamil"><label>Audience</label><input id="bkAud"><button class="btn" onclick="saveBrand()">Save Brand Kit</button><p id="bkMsg"></p></section>
+</main></div></div>
+
+<div class="wrap" id="pricing"><h2>Pricing</h2><div class="grid">
+<div class="card"><h3>FREE</h3><p>Calendar generator, caption, hashtag, CSV export.</p><b>₹0 — use now</b></div>
+<div class="card"><h3>PRO</h3><p>Live AI generation, more brands, PDF reports.</p><b>Coming soon — payment setup pending</b></div>
+<div class="card"><h3>AGENCY</h3><p>Multiple brands, team workflow.</p><b>Coming soon — payment setup pending</b></div></div>
+<h2>FAQ</h2><div class="card"><p><b>Auto post aaguma?</b> Illa — social API approval vandha dhaan. Ippo export panni manual post pannunga.</p><p><b>Data enga save aagum?</b> Indha browser localStorage la mattum.</p><p><b>AI live-a?</b> Template engine ippo work aagum. Live AI API key set panna upgrade aagum.</p></div></div>
+<footer class="wrap" style="text-align:center;color:#94a3b8">DIGIVERSE — Explore Beyond Digital • DM for order</footer>
+<script>
+const tabs=[['generator','📅 Generator'],['calendar','🗓️ Calendar'],['caption','✍️ Caption'],['hashtag','#️⃣ Hashtags'],['reel','🎬 Reel Script'],['poster','🎨 Poster Prompt'],['brand','🎯 Brand Kit']];
+side.innerHTML=tabs.map((t,i)=>`<button class="${i?'':'on'}" onclick="show('${t[0]}',this)">${t[1]}</button>`).join('');
+document.getElementById('tab-generator').classList.add('on');start.value=new Date().toISOString().slice(0,10);
+function show(id,b){document.querySelectorAll('.tab').forEach(x=>x.classList.remove('on'));document.getElementById('tab-'+id).classList.add('on');document.querySelectorAll('.side button').forEach(x=>x.classList.remove('on'));b.classList.add('on');if(id==='calendar')render()}
+let items=JSON.parse(localStorage.getItem('digiverseCal')||'[]');
+const topics=['Brand introduction','Problem your customer faces','Service benefit','Behind the scenes','Customer question answer','Offer announcement','Tips and tricks','Before / After','Myth vs Fact','Weekend engagement question','Process explanation','Trust building story','Product showcase','Common mistake','Call to action post'];
+const formats=['Post','Carousel','Reel','Story','Short Video'];
+function generate(){const b=brand.value||'Your Brand',c=cat.value||'Business',a=aud.value||'customers',n=+days.value,d0=new Date(start.value||Date.now());items=[];
+for(let i=0;i<n;i++){let d=new Date(d0);d.setDate(d.getDate()+i);let t=topics[i%topics.length];
+let cap=lang.value==='Tamil'?`${b} — ${t}. ${a} kaga special! DM pannunga.`:`${t} by ${b}. Made for ${a}. DM us to know more!`;
+items.push({date:d.toISOString().slice(0,10),platform:plat.value,format:formats[i%formats.length],topic:t,caption:cap,hashtags:'#'+b.replace(/\W/g,'')+' #'+c.replace(/\W/g,'')+' #SmallBusiness #DigitalMarketing',cta:'DM for Order',time:['9:00 AM','1:00 PM','7:00 PM'][i%3],status:'Idea',objective:obj.value})}
+save();alert(n+' days calendar ready! Calendar tab paarunga.');show('calendar',document.querySelectorAll('.side button')[1])}
+function save(){localStorage.setItem('digiverseCal',JSON.stringify(items))}
+function render(){cal.innerHTML=items.length?items.map((x,i)=>`<div class="card item"><b>${x.date}</b> <span class="badge">${x.platform} • ${x.format}</span><h4>${x.topic}</h4><p>${x.caption}</p><p>${x.hashtags}</p><p>CTA: ${x.cta} • Time: ${x.time}</p><select onchange="items[${i}].status=this.value;save()">${['Idea','Draft','Ready','Scheduled','Published'].map(s=>`<option ${s===x.status?'selected':''}>${s}</option>`).join('')}</select><button class="btn btn2" onclick="items.splice(${i},1);save();render()">Delete</button></div><br>`).join(''):'<p>No calendar yet. Generator la create pannunga.</p>'}
+function exportCSV(){let csv='Date,Platform,Format,Topic,Caption,Hashtags,CTA,Time,Status\n'+items.map(x=>[x.date,x.platform,x.format,x.topic,'"'+x.caption+'"','"'+x.hashtags+'"',x.cta,x.time,x.status].join(',')).join('\n');let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv'}));a.download='digiverse-calendar.csv';a.click()}
+function genCaption(){let t=capTopic.value||'our service';capOut.textContent=capTone.value==='Tamil'?`✨ ${t} — unga business grow panna ready-a? DM pannunga! #DIGIVERSE`:`✨ ${t} — ready to grow your business? DM us today! #DIGIVERSE #ExploreBeyondDigital`}
+function genHash(){let t=(hashTopic.value||'digital marketing').replace(/\W+/g,'');hashOut.textContent=`#${t} #DIGIVERSE #ExploreBeyondDigital #SmallBusinessIndia #TamilBusiness #SocialMediaMarketing #ContentCreator #BusinessGrowth`}
+function genReel(){let t=reelTopic.value||'our service';reelOut.innerHTML=`<p><b>Hook (0-3s):</b> Unga business-ku ${t} thevaiya?</p><p><b>Scene 1:</b> Problem kaattunga.</p><p><b>Scene 2:</b> DIGIVERSE solution kaattunga.</p><p><b>Scene 3:</b> Result + logo.</p><p><b>CTA:</b> DM FOR ORDER</p>`}
+function genPoster(){let t=posterTopic.value||'digital service';posterOut.textContent=`Premium navy blue and metallic gold poster, DIGIVERSE branding, headline "${t.toUpperCase()}", futuristic 3D globe, glassmorphism cards, cyan AI glow, clean typography, Instagram 1080x1080, DM FOR ORDER button, no personal photo, no phone number.`}
+function saveBrand(){localStorage.setItem('digiverseBrand',JSON.stringify({n:bkName.value,c:bkColor.value,v:bkVoice.value,a:bkAud.value}));bkMsg.textContent='✅ Brand kit saved on this device.'}
+let bk=JSON.parse(localStorage.getItem('digiverseBrand')||'{}');bkName.value=bk.n||'';bkColor.value=bk.c||'';bkVoice.value=bk.v||'';bkAud.value=bk.a||'';
+</script></body></html>
